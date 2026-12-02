@@ -1,22 +1,22 @@
 {
   "username": "harshalw19",
-  "generated_at": "2026-11-30T19:19:55Z",
+  "generated_at": "2026-12-02T02:42:17Z",
   "range": {
     "start": "2025-11-30",
-    "end": "2026-11-30"
+    "end": "2026-12-02"
   },
-  "total_contributions": 444,
-  "active_days": 174,
-  "avg_per_active_day": 2.6,
+  "total_contributions": 445,
+  "active_days": 175,
+  "avg_per_active_day": 2.5,
   "current_streak": {
-    "length": 108,
-    "start": "2026-08-14",
-    "end": "2026-11-29"
+    "length": 0,
+    "start": null,
+    "end": null
   },
   "longest_streak": {
-    "length": 108,
+    "length": 109,
     "start": "2026-08-14",
-    "end": "2026-11-29"
+    "end": "2026-11-30"
   },
   "best_day": {
     "date": "2026-06-24",
@@ -73,7 +73,11 @@
     },
     {
       "month": "2026-11",
-      "total": 38
+      "total": 39
+    },
+    {
+      "month": "2026-12",
+      "total": 0
     }
   ],
   "days": [
@@ -1539,6 +1543,14 @@
     },
     {
       "date": "2026-11-30",
+      "count": 1
+    },
+    {
+      "date": "2026-12-01",
+      "count": 0
+    },
+    {
+      "date": "2026-12-02",
       "count": 0
     }
   ]
